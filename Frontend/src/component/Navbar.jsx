@@ -6,10 +6,12 @@ const Navbar = () => {
     <div>
         <nav>
             <ul classname='Navbar'>
-               <li><Link to="/">Home</Link></li>
-               <li><Link to="/about">About</Link></li>
-               <li><Link to="/contact">Contact</Link></li>
-               <li><Link to="/service">Service</Link></li>
+               <li><Link className='Link' to="/">Home</Link></li>
+               <li><Link className='Link' to="/about">About</Link></li>
+               <li><Link className='Link' to="/contact">Contact</Link></li>
+               <li><Link className='Link' to="/service">Service</Link></li>
+               <li><Link className='Link' to="/useState"></Link></li>
+               <li><Link className='Link' to="/useEffect"></Link></li>
             </ul>
         </nav>
     </div>
